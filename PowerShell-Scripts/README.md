@@ -1,3 +1,8 @@
 # IT Support PowerShell Scripts
 
-This folder contains automation scripts for common IT support tasks.
+Automation scripts for common IT support tasks.
+
+## Scripts
+
+- check-disk-space.ps1
+- system-health-check.ps1
